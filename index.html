@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Côté Saint-Germain — Restaurant &amp; bar à cocktails · Paris 6e</title>
+<meta name="description" content="Côté Saint-Germain, restaurant français et bar à cocktails au 150 boulevard Saint-Germain, Paris 6e. Ouvert tous les jours de 9h à 2h.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1400&q=70&auto=format&fit=crop">
+<style>
+:root{--night:#0c0d16;--night2:#151726;--champ:#e9d5a9;--rose:#e8697a;--fog:#a6a3b4;--line:rgba(233,213,169,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Syne,system-ui,sans-serif;background:var(--night);color:#f2eee6;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}
+.bod{font-family:"Bodoni Moda",Didot,serif}
+.wrap{width:min(1240px,92vw);margin:auto}
+header{position:fixed;top:0;left:0;right:0;z-index:20;mix-blend-mode:normal;transition:background .4s}
+header.solid{background:rgba(12,13,22,.85);backdrop-filter:blur(12px)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:78px}
+.logo{text-decoration:none;font-family:"Bodoni Moda";font-size:1.35rem;letter-spacing:.02em}
+.logo i{color:var(--champ)}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+.nav ul a{text-decoration:none;color:var(--fog);transition:color .3s}.nav ul a:hover{color:var(--champ)}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;border:1px solid var(--champ);color:var(--champ);text-decoration:none;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;transition:all .35s}
+.pill:hover{background:var(--champ);color:var(--night)}
+.pill.solid{background:var(--champ);color:var(--night)}.pill.solid:hover{background:transparent;color:var(--champ)}
+/* hero */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;position:relative;padding-top:78px}
+.hero::before{content:"";position:absolute;width:60vw;height:60vw;left:-20vw;top:-10vw;background:radial-gradient(circle,rgba(232,105,122,.22),transparent 60%);filter:blur(20px);animation:glow 8s ease-in-out infinite alternate}
+@keyframes glow{to{transform:translate(8vw,6vw) scale(1.1)}}
+.hero-txt{position:relative;z-index:2;padding-left:4vw}
+.clock{display:inline-flex;align-items:center;gap:12px;font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--champ)}
+.clock b{font-weight:600;color:var(--rose)}
+.hero h1{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(3.6rem,8.4vw,8.6rem);line-height:.9;letter-spacing:-.02em;margin:28px 0}
+.hero h1 i{color:var(--champ)}
+.hero h1 .w{display:inline-block;opacity:0;filter:blur(12px);transform:translateY(20px);animation:blurin 1.2s cubic-bezier(.2,.7,.1,1) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.15s}.hero h1 .w:nth-child(3){animation-delay:.3s}.hero h1 .w:nth-child(4){animation-delay:.45s}
+@keyframes blurin{to{opacity:1;filter:none;transform:none}}
+.hero p{max-width:470px;color:var(--fog);font-size:1.05rem}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero-visual{position:relative;height:100%;min-height:620px}
+.arch{position:absolute;right:4vw;top:50%;transform:translateY(-50%);width:min(440px,34vw);aspect-ratio:3/4.3;border-radius:999px 999px 0 0;overflow:hidden;border:1px solid var(--line);animation:rise 1.4s .2s cubic-bezier(.2,.7,.1,1) both}
+.arch img{width:100%;height:100%;object-fit:cover}
+@keyframes rise{from{opacity:0;transform:translateY(-40%)}}
+.ring{position:absolute;z-index:3;right:calc(4vw + min(440px,34vw) - 70px);bottom:12%;width:150px;height:150px;animation:spin 20s linear infinite}
+.ring text{fill:var(--champ);font-size:10.5px;letter-spacing:3px;font-family:Syne;text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* hours strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div div{padding:26px 0;border-right:1px solid var(--line);padding-left:24px}
+.strip div div:last-child{border-right:0}
+.strip small{display:block;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--fog)}
+.strip span{font-family:"Bodoni Moda";font-size:1.35rem}
+section{padding:120px 0}
+.label{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.h2{font-family:"Bodoni Moda";font-weight:400;font-size:clamp(2.6rem,5.4vw,5rem);line-height:.98;letter-spacing:-.01em;margin:16px 0 22px}
+.h2 i{color:var(--champ)}
+/* moments */
+.moments{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.moment{position:relative;border-radius:22px;overflow:hidden;min-height:480px;display:flex;align-items:flex-end;isolation:isolate}
+.moment img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.7,.1,1),filter .6s}
+.moment::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 30%,rgba(12,13,22,.92))}
+.moment:hover img{transform:scale(1.06)}
+.moment div{padding:30px}
+.moment .t{font-family:"Bodoni Moda";font-size:3.2rem;line-height:1;color:var(--champ)}
+.moment h3{font-weight:600;font-size:1.2rem;margin:6px 0}
+.moment p{color:#cfcbd8;font-size:.92rem}
+/* carte */
+.carte{background:var(--night2);border-radius:40px 40px 0 0}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:36px 0 40px}
+.tab{background:none;border:1px solid var(--line);color:var(--fog);padding:11px 22px;border-radius:999px;font:inherit;font-size:.85rem;letter-spacing:.08em;cursor:pointer;transition:all .3s}
+.tab[aria-selected=true],.tab:hover{border-color:var(--champ);color:var(--night);background:var(--champ)}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:4px 60px}
+.panel.on{display:grid;animation:fade .6s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.item{padding:20px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.item h4{font-family:"Bodoni Moda";font-weight:400;font-size:1.4rem}
+.item p{color:var(--fog);font-size:.85rem}
+.item span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);white-space:nowrap}
+.carte-foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center;margin-top:50px;padding:28px 32px;border:1px solid var(--line);border-radius:20px}
+.carte-foot b{font-family:"Bodoni Moda";font-weight:400;font-size:2.2rem;color:var(--champ)}
+/* events */
+.events{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.events .img{border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:4/5}
+.events .img img{width:100%;height:100%;object-fit:cover}
+.events ul{list-style:none;margin:26px 0 36px}
+.events li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:center}
+.events li::before{content:"✦";color:var(--rose)}
+/* infos */
+.infos{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.infos .txt{padding:56px}
+.infos h3{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--fog);margin:28px 0 8px}
+.infos h3:first-of-type{margin-top:22px}
+.infos p,.infos a{font-family:"Bodoni Moda";font-size:1.5rem;line-height:1.3;text-decoration:none}
+.infos a:hover{color:var(--champ)}
+.infos iframe{width:100%;height:100%;min-height:440px;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.6)}
+.feats{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.feats span{font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--fog)}
+footer{padding:50px 0;color:var(--fog);font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:30px}
+footer b{color:var(--champ);font-weight:500}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.1,1)}
+.rv.in{opacity:1;transform:none}
+.mcta{display:none}
+@media(max-width:960px){
+ .nav ul{display:none}
+ .hero{grid-template-columns:1fr;padding-top:110px}
+ .hero-txt{padding:0 4vw}
+ .hero-visual{min-height:auto;padding:40px 4vw 60px}
+ .arch{position:relative;right:auto;top:auto;transform:none;width:100%;max-width:420px;margin:auto}
+ .ring{display:none}
+ .strip .wrap{grid-template-columns:1fr 1fr}.strip div div:nth-child(2){border-right:0}.strip div div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .moments,.events,.infos{grid-template-columns:1fr}.moment{min-height:380px}
+ .panel{grid-template-columns:1fr}
+ .infos .txt{padding:36px 24px}
+ section{padding:84px 0}
+ .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}
+ .mcta a{flex:1;justify-content:center}
+ footer{padding-bottom:100px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero h1 .w,.rv{opacity:1;filter:none;transform:none}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap nav">
+ <a class="logo" href="#">Côté <i>Saint-Germain</i></a>
+ <ul><li><a href="#moments">Moments</a></li><li><a href="#carte">La carte</a></li><li><a href="#evenements">Événements</a></li><li><a href="#infos">Infos</a></li></ul>
+ <a class="pill" href="tel:+33142493695">Réserver</a>
+</div></header>
+
+<section class="hero" style="padding-bottom:0">
+ <div class="hero-txt">
+  <div class="clock"><span id="now">Paris</span> · <b id="mood">Ouvert jusqu'à 2h</b></div>
+  <h1><span class="w">Du</span> <span class="w"><i>café</i></span><br><span class="w">au dernier</span> <span class="w"><i>cocktail.</i></span></h1>
+  <p>Une cuisine française d'excellence et une atmosphère parisienne authentique, au cœur du boulevard Saint-Germain. Tous les jours, de 9h à 2h du matin.</p>
+  <div class="ctas"><a class="pill solid" href="tel:+33142493695">Réserver une table</a><a class="pill" href="#carte">Découvrir la carte</a></div>
+ </div>
+ <div class="hero-visual">
+  <div class="arch"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1000&q=70&auto=format&fit=crop" alt="Cocktail servi au bar"></div>
+  <svg class="ring" viewBox="0 0 150 150" aria-hidden="true"><defs><path id="c" d="M75,75 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs><text><textPath href="#c">150 bd Saint-Germain · Paris 6e · 9h — 2h · </textPath></text></svg>
+ </div>
+</section>
+
+<div class="strip"><div class="wrap">
+ <div><small>Ouvert</small><span>7 jours sur 7</span></div>
+ <div><small>Horaires</small><span>9h — 2h</span></div>
+ <div><small>Prix moyen</small><span>≈ 40 €</span></div>
+ <div><small>Terrasse</small><span>Chauffée</span></div>
+</div></div>
+
+<section id="moments"><div class="wrap">
+ <div class="rv"><div class="label">Trois moments</div><h2 class="h2">Le boulevard, <i>à toute heure</i></h2></div>
+ <div class="moments">
+  <article class="moment rv"><img loading="lazy" src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=800&q=70&auto=format&fit=crop" alt="Brioche perdue"><div><div class="t">9h</div><h3>Le matin en terrasse</h3><p>Café, avocado toast et brioche perdue face au boulevard.</p></div></article>
+  <article class="moment rv"><img loading="lazy" src="https://images.unsplash.com/photo-1558030006-450675393462?w=800&q=70&auto=format&fit=crop" alt="Entrecôte grillée"><div><div class="t">13h</div><h3>Le déjeuner, le dîner</h3><p>Entrecôte béarnaise, turbot au champagne, tartares… la grande brasserie française.</p></div></article>
+  <article class="moment rv"><img loading="lazy" src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&q=70&auto=format&fit=crop" alt="Bar à cocktails le soir"><div><div class="t">23h</div><h3>La nuit au bar</h3><p>Cocktails et soirées foot, jusqu'à 2h du matin.</p></div></article>
+ </div>
+</div></section>
+
+<section class="carte" id="carte"><div class="wrap">
+ <div class="rv"><div class="label">La carte</div><h2 class="h2">Les classiques, <i>avec éclat</i></h2></div>
+ <div class="tabs" role="tablist">
+  <button class="tab" role="tab" aria-selected="true" data-p="p1">Entrées</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p2">Plats</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p3">Salades &amp; snacks</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p4">Desserts</button>
+ </div>
+ <div class="panel on" id="p1">
+  <div class="item"><div><h4>Soupe à l'oignon gratinée</h4><p>Le grand classique parisien</p></div><span>Tradition</span></div>
+  <div class="item"><div><h4>6 escargots de Bourgogne</h4><p>Beurre persillé</p></div><span>Terroir</span></div>
+  <div class="item"><div><h4>Cuisses de grenouille</h4><p>Ail et persil</p></div><span>Terroir</span></div>
+  <div class="item"><div><h4>Tartare de thon rouge</h4><p>Avocat</p></div><span>Frais</span></div>
+  <div class="item"><div><h4>Carpaccio Saint-Jacques &amp; saumon</h4><p>Finement tranché</p></div><span>Mer</span></div>
+  <div class="item"><div><h4>Foie gras maison</h4><p>Préparé sur place</p></div><span>Maison</span></div>
+  <div class="item"><div><h4>Burrata AOP</h4><p>Crémeuse</p></div><span>Italie</span></div>
+  <div class="item"><div><h4>Nems</h4><p>À partager</p></div><span>Partage</span></div>
+ </div>
+ <div class="panel" id="p2">
+  <div class="item"><div><h4>Entrecôte 300 g</h4><p>Sauce béarnaise</p></div><span>Signature</span></div>
+  <div class="item"><div><h4>Turbot, sauce champagne</h4><p>Poisson noble</p></div><span>Mer</span></div>
+  <div class="item"><div><h4>Magret de canard</h4><p>Cuisson rosée</p></div><span>Terroir</span></div>
+  <div class="item"><div><h4>Tartare de bœuf</h4><p>Préparé minute</p></div><span>Classique</span></div>
+  <div class="item"><div><h4>Risotto aux gambas</h4><p>Crémeux</p></div><span>Mer</span></div>
+  <div class="item"><div><h4>Tataki de thon</h4><p>Mi-cuit</p></div><span>Frais</span></div>
+  <div class="item"><div><h4>Ravioles à la truffe</h4><p>Gourmand</p></div><span>Truffe</span></div>
+  <div class="item"><div><h4>Paillard de poulet</h4><p>Grillé</p></div><span>Léger</span></div>
+ </div>
+ <div class="panel" id="p3">
+  <div class="item"><div><h4>Salade de chèvre chaud</h4><p>Classique de brasserie</p></div><span>Salade</span></div>
+  <div class="item"><div><h4>César</h4><p>Poulet, parmesan</p></div><span>Salade</span></div>
+  <div class="item"><div><h4>Niçoise</h4><p>Thon, œuf, olives</p></div><span>Salade</span></div>
+  <div class="item"><div><h4>Avocado toast</h4><p>Pour le brunch</p></div><span>Matin</span></div>
+  <div class="item"><div><h4>Club sandwich</h4><p>Frites</p></div><span>Snack</span></div>
+  <div class="item"><div><h4>Cheeseburger ou veggie</h4><p>Au choix</p></div><span>Snack</span></div>
+  <div class="item"><div><h4>Calamars</h4><p>Frits</p></div><span>Partage</span></div>
+  <div class="item"><div><h4>Planches</h4><p>Pour l'apéritif</p></div><span>Partage</span></div>
+ </div>
+ <div class="panel" id="p4">
+  <div class="item"><div><h4>Crème brûlée</h4><p>Caramélisée minute</p></div><span>Classique</span></div>
+  <div class="item"><div><h4>Millefeuille maison</h4><p>Fait sur place</p></div><span>Maison</span></div>
+  <div class="item"><div><h4>Mi-cuit au chocolat</h4><p>Cœur fondant</p></div><span>Chocolat</span></div>
+  <div class="item"><div><h4>Brioche perdue</h4><p>Dorée au beurre</p></div><span>Gourmand</span></div>
+  <div class="item"><div><h4>Café gourmand</h4><p>Pour finir en douceur</p></div><span>Café</span></div>
+ </div>
+ <div class="carte-foot rv"><div><small style="color:var(--fog);letter-spacing:.2em;text-transform:uppercase;font-size:.72rem">Prix moyen par personne</small><br><b>≈ 40 €</b></div><p style="color:var(--fog);max-width:420px;font-size:.9rem">Extrait de la carte. Prix et disponibilités sur place. Livraison et vente à emporter également proposées.</p><a class="pill solid" href="https://cdn.website.dish.co/media/fe/2e/9070567/Menu.pdf" target="_blank" rel="noopener">Carte complète (PDF)</a></div>
+</div></section>
+
+<section id="evenements"><div class="wrap events">
+ <div class="img rv"><img loading="lazy" src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=900&q=70&auto=format&fit=crop" alt="Cocktails colorés"></div>
+ <div class="rv">
+  <div class="label">Événements privés</div>
+  <h2 class="h2">Vos soirées <i>à Saint-Germain</i></h2>
+  <p style="color:var(--fog);max-width:480px">De l'anniversaire au mariage, nous accueillons vos événements avec une cuisine française et des cocktails signés, en plein 6e.</p>
+  <ul><li>Mariages &amp; réceptions</li><li>Événements privés &amp; d'entreprise</li><li>Soirées football sur grand écran</li><li>Terrasse chauffée toute l'année</li></ul>
+  <a class="pill solid" href="mailto:pmjstgermain@yahoo.com?subject=%C3%89v%C3%A9nement%20priv%C3%A9%20-%20C%C3%B4t%C3%A9%20Saint-Germain">Organiser un événement</a>
+ </div>
+</div></section>
+
+<section id="infos" style="padding-top:0"><div class="wrap">
+ <div class="infos rv">
+  <div class="txt">
+   <div class="label">Nous rendre visite</div>
+   <h3>Adresse</h3><p>150 boulevard Saint-Germain<br>75006 Paris</p>
+   <h3>Horaires</h3><p>Tous les jours<br>9h00 — 2h00</p>
+   <h3>Réservation</h3><p><a href="tel:+33142493695">+33 1 42 49 36 95</a><br><a href="mailto:pmjstgermain@yahoo.com" style="font-size:1.1rem">pmjstgermain@yahoo.com</a></p>
+   <div class="feats"><span>Terrasse chauffée</span><span>Livraison</span><span>À emporter</span><span>Accessible PMR</span><span>Wi-Fi</span><span>Animaux bienvenus</span><span>AMEX · Diners · Apple Pay</span></div>
+  </div>
+  <iframe loading="lazy" title="Carte Côté Saint-Germain" src="https://www.google.com/maps?q=C%C3%B4t%C3%A9+Saint-Germain,+150+boulevard+Saint-Germain,+75006+Paris&output=embed"></iframe>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><span><b>Côté Saint-Germain</b> · 150 bd Saint-Germain, Paris 6e</span><span>Site de démonstration non officiel · Démo réalisée par <b>David Oliver</b></span></div></footer>
+<div class="mcta"><a class="pill solid" href="tel:+33142493695">Appeler</a><a class="pill" style="background:var(--night)" href="https://www.google.com/maps/search/?api=1&query=150+boulevard+Saint-Germain+75006+Paris" target="_blank" rel="noopener">Itinéraire</a></div>
+<script>
+(function(){
+ const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>40),{passive:true});
+ const t=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'}).format(new Date());
+ const h=+t.slice(0,2);document.getElementById('now').textContent='Paris, '+t.replace(':','h');
+ document.getElementById('mood').textContent=(h>=2&&h<9)?'Réouverture à 9h':(h<12&&h>=9)?'L\'heure du café':(h<18&&h>=12)?'Service en cours':'Le bar est ouvert';
+ document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===b.dataset.p))}));
+ const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+})();
+</script>
+</body>
+</html>
